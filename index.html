@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Léo – Mon assistant de lecture</title>
+<meta name="description" content="Site éducatif hors-ligne pour développer la compréhension en lecture des élèves de 4ᵉ année primaire, avec Léo l'assistant pédagogique.">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ======================= ÉCRAN 1 : ACCUEIL ======================= -->
+  <section id="ecran-accueil" class="ecran">
+    <div class="accueil-illustration" id="avatar-accueil"></div>
+    <h1 class="accueil-titre">Léo – Mon assistant de lecture</h1>
+    <p class="accueil-soustitre">Deviens un champion de la compréhension !</p>
+
+    <div class="leo-zone" style="max-width:560px;">
+      <div class="bulle-leo">
+        <button class="btn-muet" id="btn-muet-accueil" title="Activer / couper le son">🔊</button>
+        <span id="texte-bulle-leo">Bonjour ! Je suis Léo. Ensemble, nous allons devenir des champions de la lecture !</span>
+      </div>
+    </div>
+
+    <div class="formulaire-prenom">
+      <input type="text" id="champ-prenom" placeholder="Écris ton prénom (facultatif)" maxlength="20">
+    </div>
+
+    <button class="btn large" id="btn-commencer">Commencer 🚀</button>
+  </section>
+
+  <!-- ======================= ÉCRAN 2 : TABLEAU DE BORD ======================= -->
+  <section id="ecran-dashboard" class="ecran cache">
+    <div class="entete">
+      <div class="logo-mini"><div id="avatar-entete-dashboard" style="width:44px;height:44px;"></div> Léo</div>
+      <div class="barre-joueur" id="barre-joueur-dashboard"></div>
+      <button class="btn-retour" id="btn-badges">🏆 Mes badges</button>
+    </div>
+
+    <div class="leo-zone">
+      <div id="avatar-leo-dashboard" class="leo-avatar petit"></div>
+      <div class="bulle-leo"><span id="texte-bulle-leo-dashboard">Choisis une catégorie pour commencer à t'entraîner !</span></div>
+    </div>
+
+    <h2 class="titre-section">Choisis une activité</h2>
+    <div class="grille-categories" id="grille-categories"></div>
+  </section>
+
+  <!-- ======================= ÉCRAN 3 : SÉLECTION DE NIVEAU ======================= -->
+  <section id="ecran-niveaux" class="ecran cache">
+    <div class="entete">
+      <button class="btn-retour" id="btn-retour-dashboard-1">⬅ Retour</button>
+      <div class="barre-joueur" id="barre-joueur-niveaux"></div>
+    </div>
+    <div class="leo-zone">
+      <div id="avatar-leo-niveaux" class="leo-avatar petit"></div>
+      <div class="bulle-leo"><span id="texte-bulle-leo-niveaux">Choisis ton niveau de difficulté !</span></div>
+    </div>
+    <h2 class="titre-section" id="titre-categorie-niveaux"></h2>
+    <div class="grille-niveaux" id="grille-niveaux"></div>
+  </section>
+
+  <!-- ======================= ÉCRAN 4 : ACTIVITÉ ======================= -->
+  <section id="ecran-activite" class="ecran cache">
+    <div class="entete">
+      <button class="btn-retour" id="btn-retour-dashboard-2">⬅ Quitter</button>
+      <div class="barre-joueur" id="barre-joueur-activite"></div>
+    </div>
+    <div class="leo-zone" style="max-width:780px;">
+      <div id="avatar-leo-activite" class="leo-avatar petit"></div>
+      <div class="bulle-leo"><span id="texte-bulle-leo">Léo t'accompagne !</span></div>
+    </div>
+    <div class="panneau-activite" id="panneau-activite"></div>
+  </section>
+
+  <!-- ======================= ÉCRAN 5 : RÉSULTATS ======================= -->
+  <section id="ecran-resultats" class="ecran cache">
+    <div class="leo-zone" style="max-width:600px;">
+      <div id="avatar-leo-resultats" class="leo-avatar"></div>
+      <div class="bulle-leo"><span id="texte-bulle-leo-resultats"></span></div>
+    </div>
+    <div class="panneau-resultats" id="panneau-resultats"></div>
+  </section>
+
+  <!-- ======================= ÉCRAN 6 : BADGES ======================= -->
+  <section id="ecran-badges" class="ecran cache">
+    <div class="entete">
+      <button class="btn-retour" id="btn-retour-dashboard-3">⬅ Retour</button>
+      <div class="barre-joueur" id="barre-joueur-badges"></div>
+    </div>
+    <h2 class="titre-section">🏆 Mes badges et trophées</h2>
+    <div class="grille-badges" id="grille-badges"></div>
+  </section>
+
+  <footer class="pied">Léo – Mon assistant de lecture · Prototype pédagogique · Fonctionne 100% hors-ligne</footer>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/speech.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/gamification.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

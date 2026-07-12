@@ -1,0 +1,27 @@
+/* ==========================================================================
+   responsive.css — adaptation mobile / tablette
+   ========================================================================== */
+
+@media (max-width: 900px){
+  .grille-categories{ grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); }
+}
+
+@media (max-width: 640px){
+  .ecran{ padding: 14px; }
+  .leo-avatar{ width:86px; height:86px; }
+  .bulle-leo{ font-size:1rem; padding:12px 16px; }
+  .accueil-titre{ font-size: 1.9rem; }
+  .btn.large{ font-size:1.2rem; padding:16px 34px; }
+  .panneau-activite, .panneau-resultats{ padding:18px; }
+  .zone-glisser{ flex-direction:column; }
+  .grand-score{ font-size:3rem; }
+  .barre-joueur{ font-size:.85rem; padding:8px 12px; gap:8px; }
+  .entete .logo-mini{ font-size:1.05rem; }
+  .entete .logo-mini svg{ width:34px;height:34px; }
+  .carte-niveau{ width: 100%; max-width:280px; }
+}
+
+@media (max-width: 420px){
+  .leo-zone{ flex-direction:column; align-items:center; text-align:center; }
+  .bulle-leo::before{ display:none; }
+}
